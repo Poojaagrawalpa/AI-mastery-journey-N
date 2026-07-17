@@ -1,0 +1,91 @@
+/* Base Layout */
+.app-container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+  min-height: 100vh;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+/* Controls (Search & Filter) */
+.controls-container {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.controls-container input,
+.controls-container select {
+  flex: 1;
+  padding: 8px;
+}
+
+/* Form Styling */
+.task-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.task-form input {
+  flex: 1;
+}
+
+/* Themes */
+.light-theme {
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+.dark-theme {
+  background-color: #121212;
+  color: #e0e0e0;
+}
+
+.dark-theme input, 
+.dark-theme select, 
+.dark-theme button {
+  background-color: #333;
+  color: white;
+  border: 1px solid #555;
+}
+
+/* Task Item Specifics */
+.task-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.dark-theme .task-item {
+  border-color: #444;
+}
+
+.task-title {
+  flex-grow: 1;
+}
+
+.completed {
+  text-decoration: line-through;
+  opacity: 0.7;
+}
+
+.priority-badge {
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  font-weight: bold;
+  color: #000;
+}
